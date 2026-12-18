@@ -1,0 +1,721 @@
+#EXTM3U
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b559137705ded1f8.png" ,KURD-SAT┃ RUDAW HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666437&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a042d4b087b33f14.png" ,KURD-SAT┃ K24 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666438&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2e48fcda8504fb88.png" ,KURD-SAT┃ CHANNEL 8 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666439&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5031562d7168722a.png" ,KURD-SAT┃ NRT 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666440&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f001d2682afc23c1.png" ,KURD-SAT┃ NRT 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666441&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_37eb45aad68e37d6.png" ,KURD-SAT┃ KURDSAT TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666442&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_16222b8283e5d74b.png" ,KURD-SAT┃ KURDSAT NEWS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666443&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d544656120f3950.png" ,KURD-SAT┃ KURDISTAN TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666444&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d544656120f3950.png" ,KURD-SAT┃ GALI KURDISTAN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666445&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aafdc1f3cec5855d.png" ,KURD-SAT┃ KIRKUK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666446&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c6b21b7fa79661cc.png" ,KURD-SAT┃ ZAGROS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666448&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6829d1d446dc4c5a.png" ,KURD-SAT┃ PAYAM TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666449&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_edb1b3c73f308906.png" ,KURD-SAT┃ SPEDA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666450&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_01ca3393c19cc18c.png" ,KURD-SAT┃ AMOZHGARY TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666452&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_61375bae6134ed56.png" ,KURD-SAT┃ BANGAWAZ TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666453&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e4b5bf4349906101.png" ,KURD-SAT┃ NRT 4 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666454&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a9a42a0de21e71e.png" ,KURD-SAT┃ KURDMAX SORANI HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666455&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a9a42a0de21e71e.png" ,KURD-SAT┃ KURDMAX KURMANJI HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666456&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4cbd1c514bc28082.png" ,KURD-SAT┃ KURDMAX SHOW KURMANJI HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666458&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4cbd1c514bc28082.png" ,KURD-SAT┃ KURDMAX SHOW HD SORANI
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666457&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f53cb7bf49321d40.png" ,KURD-SAT┃ AVA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666436&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8d39e60fb53ba0e4.png" ,KURD-SAT┃ NRT 3 KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666459&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9a27e9b41830a12e.png" ,KURD-SAT┃ ZAROK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666460&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4aa86af5d6609d57.png" ,KURD-SAT┃ TRT KURDI
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666461&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a6323b10543e2ed5.png" ,KURD-SAT┃ IRAQIA KURDISH TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666462&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b62d409e6cf03630.png" ,KURD-SAT┃ SAHAR KURDI TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666463&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e6e90283aa5aabe2.png" ,KURD-SAT┃ MED MUSIC TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666464&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_491d19c7dcec0502.png" ,KURD-SAT┃ WAAR TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666465&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c5c9066bd780f08a.png" ,KURD-SAT┃ STERK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666467&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aa545b8dd4d42940.png" ,KURD-SAT┃ ARYEN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666468&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a0fd1ecbb1228018.png" ,KURD-SAT┃ RONAHI TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666469&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_218b286d2a1cfee3.png" ,KURD-SAT┃ CIRA TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666470&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6a52a11e3def9936.png" ,KURD-SAT┃ ROJAVA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666471&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4df3395d0a519c66.png" ,KURD-SAT┃ JIN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666472&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8672099b27403e1e.png" ,KURD-SAT┃ NEU TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666473&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_61a99d7fea754194.png" ,KURD-SAT┃ KURD CHANNEL HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666474&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_716c0cd0d9750541.png" ,KURD-SAT┃ KOMAL HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666451&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c21ab3e834d2875b.png" ,KURD-SAT┃ ROJHELAT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666466&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH SAT" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_819e7fad48ba874f.png" ,KURD-SAT┃ SHAMS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1666447&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b9550ffe9a03a4f8.png" ,KURD DVB-T┃ FAMILY RAPARIN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667682&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3372c1c20849ae40.png" ,KURD DVB-T┃ 4 KURD TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667723&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_f96683ba77b13fe3.png" ,KURD DVB-T┃ 4 PLUS+ TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667683&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_abaee86ac1c0eada.png" ,KURD DVB-T┃ ZED HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667684&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_abaee86ac1c0eada.png" ,KURD DVB-T┃ ZED+ HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667685&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e83e774296831f9f.png" ,KURD DVB-T┃ NIGA MOVIES HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667775&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5fdfa1d25e52d34e.png" ,KURD DVB-T┃ NIGA FAMILY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667686&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5fdfa1d25e52d34e.png" ,KURD DVB-T┃ NIGA KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667745&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_af9566bd2377dcad.png" ,KURD DVB-T┃ RENG SPORT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667739&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_af9566bd2377dcad.png" ,KURD DVB-T┃ RENG SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667728&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_6273fadc3888900c.png" ,KURD DVB-T┃ RENG FAMILY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667687&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_0ef6bf7870d7523c.png" ,KURD DVB-T┃ RENG KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667744&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_fed887190582e4c1.png" ,KURD DVB-T┃ RENG DOCUMENTARY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667718&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_acb240935b7e7c02.png" ,KURD DVB-T┃ RENG MUSIC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667722&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_73eb716bb05e7e1e.png" ,KURD DVB-T┃ NEWLINE 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667688&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_73eb716bb05e7e1e.png" ,KURD DVB-T┃ NEWLINE 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667689&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_5d8b2a85928c168a.png" ,KURD DVB-T┃ ASTERA MOVIES HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667773&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_136b82d96f903ae2.png" ,KURD DVB-T┃ ASTERA SHOW HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667774&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c1d337202d206f31.png" ,KURD DVB-T┃ ASTERA FAMILY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667690&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ae5510d6f98136f6.png" ,KURD DVB-T┃ ASTERA DOCUMENTARY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667716&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_0628d6eb21eda80b.png" ,KURD DVB-T┃ ASTERA CULTURE HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667717&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_99b44129d8bcdb3c.png" ,KURD DVB-T┃ ASTERA BABY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667743&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_3546b666c231d662.png" ,KURD DVB-T┃ RASAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667691&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d0bda4f1fbffd824.png" ,KURD DVB-T┃ BMC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667692&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_eb8a3feae1d40138.png" ,KURD DVB-T┃ KHAK HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667693&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_e9776645272d2c4a.png" ,KURD DVB-T┃ DASINYA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667800&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_58cec55e69c32c5d.png" ,KURD DVB-T┃ DASINYA SPORT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667735&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_58cec55e69c32c5d.png" ,KURD DVB-T┃ DASINYA SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667803&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29d973cec50794ee.png" ,KURD DVB-T┃ DASINYA KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667801&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1443c01d4be3d5c2.png" ,KURD DVB-T┃ DASINYA MUSIC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667802&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6aeab70317c8f935.png" ,KURD DVB-T┃ AFARIN BAXCHA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667742&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_40c6188d42252819.png" ,KURD DVB-T┃ AFARIN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667741&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f8d6e18ca9d0c96d.png" ,KURD DVB-T┃ ALA TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667795&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_8f250bbc79a1a0fe.png" ,KURD DVB-T┃ ASHTI FAMILY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667786&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_d93cbd58bdc301b7.png" ,KURD DVB-T┃ ASHTI QURAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667787&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ca18dffbc3c9e389.png" ,KURD DVB-T┃ ASMAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667772&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_166dbd0cc21ada6c.png" ,KURD DVB-T┃ ASO Sport FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667733&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_166dbd0cc21ada6c.png" ,KURD DVB-T┃ ASO SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667730&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_089684a740f16387.png" ,KURD DVB-T┃ ATV 2✦
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667778&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0fb5f8be3d011b02.png" ,KURD DVB-T┃ ATV✦
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667788&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_9fa9d6aac41624c5.png" ,KURD DVB-T┃ AVA Sport FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667734&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_9fa9d6aac41624c5.png" ,KURD DVB-T┃ AVA SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667726&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9d7db6ccf25077bb.png" ,KURD DVB-T┃ AZADI HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667797&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_6a3a95bb98dafa9e.png" ,KURD DVB-T┃ BABOLLY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667798&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_355561d79ba582bc.png" ,KURD DVB-T┃ BANGXWAZEN BADINAN
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667706&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_78b9aefde7875cb9.png" ,KURD DVB-T┃ BARIN FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667703&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_52a9da3f1732b5e3.png" ,KURD DVB-T┃ BARIN MOVIES FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667785&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_fb7f50a5db299fb0.png" ,KURD DVB-T┃ BARIN QURAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667783&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_tmdb_e9730cbe9c15236a.png" ,KURD DVB-T┃ BASK+ HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667754&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_tmdb_e9730cbe9c15236a.png" ,KURD DVB-T┃ BASK HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667753&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_a91f8c3a905dff65.png" ,KURD DVB-T┃ BINAR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667796&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3599c3633440405c.png" ,KURD DVB-T┃ BNAR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667711&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_5e4a31bb1272fabf.png" ,KURD DVB-T┃ BNAR MOVIES HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667782&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_040e5641f72b7db9.png" ,KURD DVB-T┃ CIHAN TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667799&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b484c3fbdd19a16c.png" ,KURD DVB-T┃ DANGI QURAN
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667705&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_c870e5c580182e97.png" ,KURD DVB-T┃ DELAL HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667804&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d47f6e3706052877.png" ,KURD DVB-T┃ DERIN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667715&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_f768c708e9bb2f3f.png" ,KURD DVB-T┃ DERWAZA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667805&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_fcc6e9ff82ace5a0.png" ,KURD DVB-T┃ DERWAZA MUSIC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667806&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_bb04f74ef9c6a080.png" ,KURD DVB-T┃ DEVER HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667807&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_021cd09f18e32d81.png" ,KURD DVB-T┃ DIMEN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667808&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_cb505f69951e7974.png" ,KURD DVB-T┃ DUHOK SPORT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667695&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_cb505f69951e7974.png" ,KURD DVB-T┃ DUHOK SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667696&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6661e9c83e8a0b73.png" ,KURD DVB-T┃ DUHOK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667694&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d73ce19165bd0ce8.png" ,KURD DVB-T┃ DUNYA TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667760&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7fbfd29f9cc34893.png" ,KURD DVB-T┃ EMAN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667759&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_037f9be2f5c6414c.png" ,KURD DVB-T┃ ESTA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667700&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a3f2976c38044055.png" ,KURD DVB-T┃ EURO KURD TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667704&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_e7864c305ab05783.png" ,KURD DVB-T┃ EVIN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667747&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_0c9aac795d8204f4.png" ,KURD DVB-T┃ FAMILY BOX INFO HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667677&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_7fb3c7ae9b2cdbd2.png" ,KURD DVB-T┃ FAMILY HAWRAMAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667678&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_7aa19f40e84cabc1.png" ,KURD DVB-T┃ FAMILY KOYA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667679&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_2f260f1e2932c150.png" ,KURD DVB-T┃ FAMILY MUSIC KURDI HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667680&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_36c911173b95ee6d.png" ,KURD DVB-T┃ FAMILY SHAFILM HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667681&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_0d0e7e20f12504d6.png" ,KURD DVB-T┃ FARMUDA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667809&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_0b997ab7de19b35d.png" ,KURD DVB-T┃ FIRST HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667810&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_c67582284f3dbc59.png" ,KURD DVB-T┃ GARYAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667811&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_3222d2164b8e1520.png" ,KURD DVB-T┃ HALABJA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667701&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_5797f2f573e1bbcb.png" ,KURD DVB-T┃ HORMZYAR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667702&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_dae0266b9edfe710.png" ,KURD DVB-T┃ IMK QURAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667761&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b1b342ff6e7dcdd0.png" ,KURD DVB-T┃ IMK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667758&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_79fd08443f4a152e.png" ,KURD DVB-T┃ INFINITY TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667780&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4d5c840d4bc6a295.png" ,KURD DVB-T┃ ISHTAR TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667766&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e1ce1eae80f8943.png" ,KURD DVB-T┃ JAMAWAR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667812&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_44b058a5c021f865.png" ,KURD DVB-T┃ JMEDIA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667840&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_f213e73da713177e.png" ,KURD DVB-T┃ JOJO MAMA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667813&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_tmdb_9fd05a89c51e88e1.png" ,KURD DVB-T┃ JUDY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667767&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_f60cf9bd7584e0d9.png" ,KURD DVB-T┃ K24 DOCUMENTARY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667814&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_027e950ced0a6e9d.png" ,KURD DVB-T┃ KALAPUR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667815&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_60a7f4e3250f8e58.png" ,KURD DVB-T┃ KANAL 21✦
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667771&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d51ce9249b89fad3.png" ,KURD DVB-T┃ KANI TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667816&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_tmdb_99eb99e6962bbf4b.png" ,KURD DVB-T┃ KIDCO HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667762&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_005c6c8696e08763.png" ,KURD DVB-T┃ KOMAL RAPARIN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667817&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42c57eb37e1db288.png" ,KURD DVB-T┃ KURD 7 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667763&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_314b48680aaa66c7.png" ,KURD DVB-T┃ KURDANA TV FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667699&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_314b48680aaa66c7.png" ,KURD DVB-T┃ KURDANA TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667818&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b26ff7dccab76eb5.png" ,KURD DVB-T┃ KURDISTAN SPORT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667736&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b26ff7dccab76eb5.png" ,KURD DVB-T┃ KURDISTAN SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667729&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1fe8133e85522d83.png" ,KURD DVB-T┃ KURDMAX MUSIC FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667721&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1fe8133e85522d83.png" ,KURD DVB-T┃ KURDMAX MUSIC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667819&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_ed9ce8eda4dd7604.png" ,KURD DVB-T┃ KURDMAX PEPULA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667820&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1b2ef1af94eb1e4d.png" ,KURD DVB-T┃ MAHABAD HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667708&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_1a5a132d5f9e8611.png" ,KURD DVB-T┃ Mihrab HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667821&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_710a9372a05d93e8.png" ,KURD DVB-T┃ MINARA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667697&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_4ea6ccedf70806c5.png" ,KURD DVB-T┃ MIX KURDY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667764&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_63167404dae33b9c.png" ,KURD DVB-T┃ MMN ACTION HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667781&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_5c2d7ea3aeeb933b.png" ,KURD DVB-T┃ MMN CLASSIC MUSICAL HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667725&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_32f555c74f4659ee.png" ,KURD DVB-T┃ MMN CLIP HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667724&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_780eefd619323a88.png" ,KURD DVB-T┃ MMN DOCUMENTARY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667719&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_5df361c133646c0b.png" ,KURD DVB-T┃ MMN DRAMA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667779&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_a71b3942a137c66f.png" ,KURD DVB-T┃ MMN KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667746&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_a32d649dfca68edf.png" ,KURD DVB-T┃ MMN MOVIES HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667777&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_f227d9769f9cb0f6.png" ,KURD DVB-T┃ MMN NEWS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667709&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_d95bc3295bacec50.png" ,KURD DVB-T┃ MMN QURAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667755&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_3342e054edf17b76.png" ,KURD DVB-T┃ MMN SHOW HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667710&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_65c61320ba5ccc43.png" ,KURD DVB-T┃ MMN SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667732&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_4c185ba4e227a1c8.png" ,KURD DVB-T┃ MTV Family HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667822&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b19f1c85f4a18777.png" ,KURD DVB-T┃ MTV KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667794&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aaaf3360471d65ef.png" ,KURD DVB-T┃ MTV Music HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667823&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_a17a90cc97e044cc.png" ,KURD DVB-T┃ MTV SPORT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667737&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_a17a90cc97e044cc.png" ,KURD DVB-T┃ MTV Sport HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667824&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_62f4138bf69c72fb.png" ,KURD DVB-T┃ NAQSHI-MEDIA
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667768&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_f1383418e219947a.png" ,KURD DVB-T┃ NEXT.BADINAN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667714&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_7870896693a4b7eb.png" ,KURD DVB-T┃ NISHTIMANI MN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667825&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2ac54ac9f19da97e.png" ,KURD DVB-T┃ NOOR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667826&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ee0421c3e019dcd.png" ,KURD DVB-T┃ NRT SPORT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667738&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ee0421c3e019dcd.png" ,KURD DVB-T┃ NRT SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667727&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_tmdb_f5bc4311e507fa44.png" ,KURD DVB-T┃ ONE WORLD HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667720&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_6f7cfac103d4b1a8.png" ,KURD DVB-T┃ PELISTANK HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667827&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_063cc6d219740168.png" ,KURD DVB-T┃ QALLAM GEO TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667828&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_8c65987877c5c407.png" ,KURD DVB-T┃ QALLAM ISLAM TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667829&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_a1faf6c7fdfff9e9.png" ,KURD DVB-T┃ QALLAM KIDS TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667830&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_2e090a6d75ff567a.png" ,KURD DVB-T┃ QALLAM TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667831&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_718b5f019b288b3d.png" ,KURD DVB-T┃ QELLAT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667698&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_aa749212b1782519.png" ,KURD DVB-T┃ RAMAN FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667751&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_aa749212b1782519.png" ,KURD DVB-T┃ RAMAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667832&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_1101bc740049b01b.png" ,KURD DVB-T┃ RANYA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667833&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_505c6c6b2e9e248b.png" ,KURD DVB-T┃ RANYA CITY
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667765&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_897e4812aeac7095.png" ,KURD DVB-T┃ RAWSHAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667712&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fe8641d269c14fc5.png" ,KURD DVB-T┃ RED TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667750&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb34b98184d453f5.png" ,KURD DVB-T┃ ROZH TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667834&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_40235410ecf7f49d.png" ,KURD DVB-T┃ SADA TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667752&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_70d5510fa6f3a03d.png" ,KURD DVB-T┃ SAN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667790&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_162f4db7beba357e.png" ,KURD DVB-T┃ SHAR TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667756&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_f6f50bfeb6965e17.png" ,KURD DVB-T┃ SHELADIZE HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667835&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_3cd16913cbf7176d.png" ,KURD DVB-T┃ SHNA TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667784&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56624076017f201a.png" ,KURD DVB-T┃ SIMA TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667838&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_efba7a8abb6eff85.png" ,KURD DVB-T┃ SIMA SPORT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667740&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_efba7a8abb6eff85.png" ,KURD DVB-T┃ SIMA SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667837&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_0126f04bbf06b0f8.png" ,KURD DVB-T┃ SIMA KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667836&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_a2c16ec8e53db63d.png" ,KURD DVB-T┃ SORAN ENTERTAINMENT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667793&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1fced8baf6224930.png" ,KURD DVB-T┃ SOZ TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667791&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_962ff3ea46fe0fca.png" ,KURD DVB-T┃ SOZ TV QURAN
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667792&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_552b10d4d91910b2.png" ,KURD DVB-T┃ SPEDA DRAMA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667776&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_fa0c82669d17edd2.png" ,KURD DVB-T┃ SPI QURAN
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667748&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_eab33c9d44fabc37.png" ,KURD DVB-T┃ SPI SPORTS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667749&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_0ea2fb1df168d249.png" ,KURD DVB-T┃ SPI TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667757&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_28743e3b7f4c125d.png" ,KURD DVB-T┃ SRUSHT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667770&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_9e0967e157859f89.png" ,KURD DVB-T┃ TASAWF HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667839&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8eefe2a07797b3b1.png" ,KURD DVB-T┃ UTV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667769&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_7d5115fdcf1d3468.png" ,KURD DVB-T┃ UTV 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667841&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_774736ca3a0d5c4d.png" ,KURD DVB-T┃ WALLA CHAMCHAMAL TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667713&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_1ef5bca1c22ffa7a.png" ,KURD DVB-T┃ WELAT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667789&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_0d82af8b0b7916ca.png" ,KURD DVB-T┃ XABIR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667842&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_d517020dd898c8e9.png" ,KURD DVB-T┃ ZAXO FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667707&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_d517020dd898c8e9.png" ,KURD DVB-T┃ ZAXO HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667843&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_63d42f1307c4f66f.png" ,KURD DVB-T┃ ZAXO SPORT
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667731&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_b419418007dd5704.png" ,KURD DVB-T┃ ZHYAR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667844&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH DVB-T" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_titel_6474b61c5e2e5b7b.png" ,KURD DVB-T┃ ZNAR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1667845&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e1aba799722b273c.png" ,☰☰☰☰ KURD┃ SURYOYO ┃SD┃ ☰☰☰☰
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=213888&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_21fdece99e5213ae.png" ,KURD┃ SURYOYO SAT
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=213759&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ce12c054b0c973e8.png" ,KURD┃ SUROYO TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=213761&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1032021fd95403dc.png" ,KURD┃ SUBORO TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=213760&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0cb44194d2b239ae.png" ,☰☰☰☰ KURD┃ KURDISTAN ┃SD┃ ☰☰☰☰
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=213889&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_65051f40cd20b04e.png" ,KURD┃ NRT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638753&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0076c931553ae299.png" ,KURD┃ NRT 2 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638752&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cfeefd5c081d5780.png" ,KURD┃ NRT 3 KIDS
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638751&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ef371d3db0148b72.png" ,KURD┃ NRT 4 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638750&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ccb91b18a5b7713.png" ,KURD┃ KURDMAX FHD KUR
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638749&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ccb91b18a5b7713.png" ,KURD┃ KURDMAX FHD SOR
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638748&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ccb91b18a5b7713.png" ,KURD┃ KURDMAX SHOW FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638747&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ccb91b18a5b7713.png" ,KURD┃ KURDMAX PEPULE FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638746&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ccbac74d0a06e090.png" ,KURD┃ KTV FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638745&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c11776b05575b26e.png" ,KURD┃ K24 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638744&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2a76add0d7a736ad.png" ,KURD┃ ZAGROS FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638743&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b752b2e83e0f22c.png" ,KURD┃ AVA TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638741&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4d5c840d4bc6a295.png" ,KURD┃ ISHTAR TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638740&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_72522c9f34fbe0bf.png" ,KURD┃ RUDAW FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638739&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d89322a607c57303.png" ,KURD┃ KURDSAT NEWS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638738&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6d5d6cd274f80386.png" ,KURD┃ RONAHI TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638737&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_20626db59570ab82.png" ,KURD┃ STERK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638736&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_aad90b59c951ed88.png" ,KURD┃ TRT KURDI FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638735&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be616977c56d94fb.png" ,KURD┃ MEDYA HABER TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638734&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_67e3a5cb83ab7533.png" ,KURD┃ ARYEN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638732&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b7a00b8a54ea79e.png" ,KURD┃ MED MUZIK
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638731&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b62978f8c9ef89c4.png" ,KURD┃ ZAROK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638730&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_096eda79ff94d8f8.png" ,KURD┃ CIRA TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638729&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_11fd498615372aeb.png" ,KURD┃ WAAR TV FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638728&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5056675bcc54681f.png" ,KURD┃ KURDSAT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638727&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0dfcd6c65a21c646.png" ,KURD┃ ROJAVA TV FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638726&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8ae4645d94fbffa8.png" ,KURD┃ KIRKUK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638725&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1fe8133e85522d83.png" ,KURD┃ KURDMAX MUSIC FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638724&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3d2905477b3d04dc.png" ,KURD┃ SPEDA TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638723&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_24e5baa8e62f7c05.png" ,KURD┃ BANGWAZ TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638722&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8e971b939c660964.png" ,KURD┃ SAHAR KURDI
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638721&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_53ead4ae6ff4bac7.png" ,KURD┃ PAYAM TV FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638720&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_171895917005addd.png" ,KURD┃ JIN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638719&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ca18dffbc3c9e389.png" ,KURD┃ ASMAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638718&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_99b44129d8bcdb3c.png" ,KURD┃ ASTERA BABY
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638717&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c1d337202d206f31.png" ,KURD┃ ASTERA FAMILY
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638716&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_136b82d96f903ae2.png" ,KURD┃ ASTERA MOVIE HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638715&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2cd82263df2b1b54.png" ,KURD┃ ASTERA SPORT
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638714&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e818b677b17cd709.png" ,KURD┃ KOMAL HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638713&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e30688db335b2598.png" ,KURD┃ NEWLINE HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638712&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0cc792006d26fa65.png" ,KURD┃ NEWLINE2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638711&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5fdfa1d25e52d34e.png" ,KURD┃ NIGA FAMILY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638710&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5fdfa1d25e52d34e.png" ,KURD┃ NIGA KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638709&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e83e774296831f9f.png" ,KURD┃ NIGA MOVIES HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638708&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a30f744707cc1c49.png" ,KURD┃ QALAT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638707&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_db203f4984244fc7.png" ,KURD┃ RENG DOCUMENT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638706&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ea6fe9d4a0e6d26f.png" ,KURD┃ RENG HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638705&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2d260d6a6efe11c8.png" ,KURD┃ SHAYSTA TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638704&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7f19c8346496022a.png" ,KURD┃ U TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638703&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_abaee86ac1c0eada.png" ,KURD┃ ZED TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638702&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7c16585fa875eb0.png" ,KURD┃ DERWAZE TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638701&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6661e9c83e8a0b73.png" ,KURD┃ DUHOK TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638700&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0ff0510bae27ae50.png" ,KURD┃ GALI KURDISTAN
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638699&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_260662b9399e9b84.png" ,KURD┃ ATV KURD HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638698&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a039005a1870791.png" ,KURD┃ ZAROK (SORANI)
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638697&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3e9e757b5cfa0c81.png" ,KURD┃ IRAQIYA KURDISH HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638696&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7ccb91b18a5b7713.png" ,KURD┃ KURDMAX HD (KURMAJI)
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638695&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5a79c55c18c38d34.png" ,KURD┃ NEWMAX COMEDY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638694&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb34b98184d453f5.png" ,KURD┃ ROZH HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638693&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2ca119448f61dc19.png" ,KURD┃ NUBAR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638692&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e53634739187a318.png" ,KURD┃ AMOZHGARY TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638691&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_16ac9c161607d529.png" ,KURD┃ UTV DUHOK
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638690&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_58cec55e69c32c5d.png" ,KURD┃ DASINYA SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638689&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6b3d14179a3e6f4b.png" ,KURD┃ HELHELOK HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638688&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d403578d0be48829.png" ,KURD┃ PESHMARGA HD (ONLY LIVE)
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638687&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_77eca9c5b9f3eb22.png" ,KURD┃ BEFRIN HD (ONLY LIVE)
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638686&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d51ce9249b89fad3.png" ,KURD┃ KANI HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638685&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29d973cec50794ee.png" ,KURD┃ DASINYA KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638684&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1443c01d4be3d5c2.png" ,KURD┃ DASINYA MUSIC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638683&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_de82caac1a1e287a.png" ,KURD┃ AFARIN KIDS tv
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638682&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3bbe8c55903009e4.png" ,KURD┃ NEWMAX MUSIC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638681&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3372c1c20849ae40.png" ,KURD┃ 4KURD HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638680&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7d7f190ef27ccfbb.png" ,KURD┃ NOHADRA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638679&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_253e7e4cca280971.png" ,KURD┃ KURD TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638678&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9df5a6ff702180a2.png" ,KURD┃ NIROJ TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638677&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c76da957b718478d.png" ,KURD┃ WWE HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638676&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_5c97e1e408f70203.png" ,KURD┃ KNN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638675&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_66d3c19665d6079b.png" ,KURD┃ DUHOK SPORTS
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638674&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2c68361c6ae20c67.png" ,KURD┃ KURDISTAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638673&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ce512cd1a391b9f4.png" ,KURD┃ KURDISTAN 24 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638672&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_23629ed3974a82d3.png" ,KURD┃ GELI KURDISTAN TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638671&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_355561d79ba582bc.png" ,KURD┃ BANGXWAZEN BADINAN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638670&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8525dc22eb51e6dd.png" ,KURD┃ NEWMAX KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638669&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d89ee827de4c720b.png" ,KURD┃ HAVRANG TV HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638668&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56624076017f201a.png" ,KURD┃ SIMA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638667&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a3f2976c38044055.png" ,KURD┃ EURO KURD HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638666&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f8fed99758fbfdab.png" ,KURD┃ AZHIN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638665&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_40c84a1ceb958490.png" ,KURD┃ LIFE HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638664&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d47f6e3706052877.png" ,KURD┃ DERIN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638663&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ce79d410aed00c26.png" ,KURD┃ SHAKROK KIDS
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638662&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_40235410ecf7f49d.png" ,KURD┃ SADA TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638661&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27c831ca98c56740.png" ,KURD┃ KURD CHANNEL
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638660&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_1ee0421c3e019dcd.png" ,KURD┃ NRT SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638657&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9e1ce1eae80f8943.png" ,KURD┃ JAMAWAR TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638656&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_78b9aefde7875cb9.png" ,KURD┃ BARIN TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638655&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b312248fe87208a1.png" ,KURD┃ BARIN FAMILY
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638654&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7aa803e5243f2672.png" ,KURD┃ ERBIL TV
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638653&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ae5510d6f98136f6.png" ,KURD┃ ASTERA DOCUMENTARY HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638652&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_79a01b9bb6265a63.png" ,KURD┃ PIROZ HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638651&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ed5df4b7f12c4b9f.png" ,KURD┃ DERWAZE MUSIC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638650&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_206e1ca7cd63cc00.png" ,KURD┃ NEWLINE KIDS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638649&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8c08ea90e31251f4.png" ,KURD┃ NEWLINE MOVIES HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638648&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_c61c228e49889827.png" ,KURD┃ NEWLINE SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638647&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_def8b98dd48a1ac3.png" ,KURD┃ NEWLINE BOLLYWOOD HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638646&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d0bda4f1fbffd824.png" ,KURD┃ BMC HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638645&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6aeab70317c8f935.png" ,KURD┃ AFARIN BAXCHA HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638644&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3599c3633440405c.png" ,KURD┃ BNAR HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638643&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_654826fc307b36d5.png" ,KURD┃ LD SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638642&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fb559f3b66602ad3.png" ,KURD┃ LD YARAN HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638641&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cf557b6228917d1c.png" ,KURD┃ ZED PLUS HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638640&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_28743e3b7f4c125d.png" ,KURD┃ SRUSHT
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=638639&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665880&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665891&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 3 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665881&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 4 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665882&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 5 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665890&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 6 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665883&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 7 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665884&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 8 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665889&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 9 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665888&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ACTION 10 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665885&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA SPORT 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665887&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665908&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665909&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 3 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665916&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 5 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665910&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 6 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665911&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 7 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665912&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 8 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665913&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 9 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665914&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA COMEDY 10 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665915&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA BIOGRAPHY 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665907&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA BIOGRAPHY 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665900&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA BIOGRAPHY 3 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665906&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA BIOGRAPHY 4 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665901&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA BIOGRAPHY 5 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665902&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA BIOGRAPHY 6 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665903&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA BIOGRAPHY 7 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665904&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA BIOGRAPHY 8 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665905&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ANIMATION 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665892&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ANIMATION 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665893&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ANIMATION 3 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665895&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ANIMATION 4 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665894&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ANIMATION 5 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665896&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ANIMATION 6 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665897&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ANIMATION 7 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665898&extension=ts
+#EXTINF:-1 group-title="KURD┃ KURDISH 24/7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_09425f382c59a027.png" ,KURD┃ KURD CINEMA ANIMATION 8 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1B:79:38:06:DF&stream=1665899&extension=ts
